@@ -6,20 +6,26 @@ filename: index.md
 <img align="center" src="Photos/Kulbaba_Photo.jpg" width="400" height=auto >
 
 ## Dr. Mason W. Kulbaba <br>
-
 I am an evolutionary ecologist with a particular interest in flowering plant reproduction and how plants interact with their environments (both abiotic and biotic). My research applies powerful quantitative tools to fundamental questions of eco-evo dynamics, such as evaluating the capacity for adaptation and evolutionary rescue under contemporary natural selection, and describing the functional role of within-individual floral variation to plant reproduction. Please see the **Research Interests** link below for more details. 
 
-## Position
+## Contact
 Assistant Professor of Plant Evolutionary Ecology <br>
 Department of Biology <br>
 University of Winnipeg <br>
 515 Portage Ave. <br>
 Winnipeg, Manitoba, Canada <br>
 R3B 2E9 <br>
-
-## Contact
 **Email**: m.kulbaba[at]uwinnipeg.ca
 
+**Office**: 2RC025 <br>
+**Lab**: 2RC097 <br>
+
+## News
+### July 2026
+NSERC funding is available to support research for graduate and undergraduate students, and I welcome inquiries from potential post-doctoral scholars. If interested, please email me: <br>
+* statement of your research interests <br>
+* unofficial transcript <br>
+* CV or resume <br>
 
 ## Links
 [Photos](photos.md) <br>
@@ -28,12 +34,11 @@ R3B 2E9 <br>
 [GitHub Repositories](https://github.com/mason-kulbaba) <br>
 
 
-
 ## Education and Experience
 2026 - _present_     Assistant Professor of Plant Evolutionary Ecology, University of Winnipeg, Winnipeg, MB, Canada. <br>
 2023 - 2026          Assistant Professor & Herbarium Curator. Biology, St. Mary's University, Calgary AB, Canada. <br>
 2020 - 2023          Assistant Professor & Herbarium Curator. Biology, Our Lady of the Lake University, San Antonio, TX, USA. <br>
-2018 - 2019          Postdoc. Dept. Biologial Sciences. University of Calgary <br>
+2018 - 2020          Postdoc. Dept. Biologial Sciences. University of Calgary <br>
           Supervisor: [Dr. Lawrence D. Harder](https://profiles.ucalgary.ca/lawrence-harder) <br>
 2016 – 2018          Postdoc. Dept. Ecology, Evolution, and Behavior. University of Minnesota <br>
           Supervisor [Dr. Ruth G. Shaw](https://ruthgshaw.wordpress.com/news-archive/people/) <br>
@@ -61,11 +66,11 @@ R3B 2E9 <br>
 
 
 ### *Published*
-Harder, L. D. and **_Kulbaba, M. W._** (*In Press*) The richness, frequency and relatedness components of mate diversity and mate portfolios. [Early View Open Access Link](https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71424?utm_medium=article&utm_source=researchgate.net)
+Harder, L. D. and **_Kulbaba, M. W._** (2026) The richness, frequency and relatedness components of mate diversity and mate portfolios. New Phytologist 251: 3703-3713. [Open Access Link](https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71424?utm_medium=article&utm_source=researchgate.net)
 
 Shaw, R. G., C. J. Geyer, ***M. W. Kulbaba***, S. N. Sheth, V. M. Eckhart & R. E. Pain (2026) Realization of ongoing evolutionary adaptation in the field. Evolution Letters 10: 315-325. [Open Access Link](https://academic.oup.com/evlett/article/10/3/315/8651465) <br>
 
-Alayna Mead, Joie R. Beasley-Bennett, Andrew Bleich, Dylan Fischer, Shelby Flint, Julie Golightly, Sara K. Klopf, ***Mason W. Kulbaba***, Jesse R. Lasky, Jared M. LeBoldus, David B. Lowry, Nora Mitchell, Emily Moran, Jason P. Sexton, Kelsey L. Søndreli, Baxter Worthing, Michelle Zavala-Paez, Matthew C. Fitzpatrick, Jason Holliday, Stephen Keller, Jill A. Hamilton 2026. Variation in responses to temperature across admixed genotypes of Populus trichocarpa × P. balsamifera predict geographic shifts in regions where hybrids are favored. New Phytologist 249: 1509-1526. [Open Access Link](https://nph.onlinelibrary.wiley.com/doi/epdf/10.1111/nph.70787)
+Alayna Mead, Joie R. Beasley-Bennett, Andrew Bleich, Dylan Fischer, Shelby Flint, Julie Golightly, Sara K. Klopf, ***Mason W. Kulbaba***, Jesse R. Lasky, Jared M. LeBoldus, David B. Lowry, Nora Mitchell, Emily Moran, Jason P. Sexton, Kelsey L. Søndreli, Baxter Worthing, Michelle Zavala-Paez, Matthew C. Fitzpatrick, Jason Holliday, Stephen Keller, Jill A. Hamilton (2026) Variation in responses to temperature across admixed genotypes of Populus trichocarpa × P. balsamifera predict geographic shifts in regions where hybrids are favored. New Phytologist 249: 1509-1526. [Open Access Link](https://nph.onlinelibrary.wiley.com/doi/epdf/10.1111/nph.70787)
 
 ***Kulbaba, M. W.*** and L. D. Harder. (2025) A SNP-based approach to estimating the mating and relatedness components of plant mating portfolios. Botany 103: 1-9. [Open Access Link](https://cdnsciencepub.com/doi/10.1139/cjb-2024-0120)
 
