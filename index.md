@@ -61,11 +61,11 @@ NSERC funding is available to support research for graduate and undergraduate st
 
 ⭐Arteaga, G. and **_Kulbaba, M. W_**. (*Revision in review*). Within-individual floral variation and the dynamic morphology of _Vicia americana_ (Fabaceae) reproductive phenotypes.
 
-⭐Redick, R., ***Kulbaba, M. W.***, and S. Vamosi. (*Revision in review*) Microsatellite markers support two distinct introductions of Scotch Broom (*Cytisus scoparius*) to Vancouver Island. <br>
-
 
 
 ### *Published*
+⭐Redick, R., ***Kulbaba, M. W.***, and S. Vamosi. (2026) Microsatellite markers support two distinct introductions of Scotch Broom (*Cytisus scoparius*) to Vancouver Island. [Open Access Link](https://static1.squarespace.com/static/5443d7c7e4b06e8b47de9a55/t/6ab00a95802af37212dbd3fe/1789921941672/202611-RA-Redick-Scotch-Broom.pdf) Journal of Young Investigators 29: 1-7.  <br>
+
 Harder, L. D. and **_Kulbaba, M. W._** (2026) The richness, frequency and relatedness components of mate diversity and mate portfolios. New Phytologist 251: 3703-3713. [Open Access Link](https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71424?utm_medium=article&utm_source=researchgate.net)
 
 Shaw, R. G., C. J. Geyer, ***M. W. Kulbaba***, S. N. Sheth, V. M. Eckhart & R. E. Pain (2026) Realization of ongoing evolutionary adaptation in the field. Evolution Letters 10: 315-325. [Open Access Link](https://academic.oup.com/evlett/article/10/3/315/8651465) <br>
